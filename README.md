@@ -8,9 +8,16 @@
 
 world for Foundry VTT
 
-インストール方法
+> **Foundry VTT v14 をお使いの方へ**
+> v14 ではワールドのインストールが廃止されたため、アドベンチャーモジュール版を用意しています。
+> [v14 版（アドベンチャーモジュール）のリリース](https://github.com/kenken-trpg/kaibutsuchintai/releases/latest) ／ [v14-adventure ブランチ](https://github.com/kenken-trpg/kaibutsuchintai/tree/v14-adventure)
+>
+> 「モジュールのインストール」のマニフェストURLに以下を貼り付けてください。
+> `https://github.com/kenken-trpg/kaibutsuchintai/releases/latest/download/module.json`
 
-対応 Foundry VTT: v11〜v13（v14 はワールドのマニフェストURLインストールに対応していません）
+インストール方法（v11〜v13・ワールド版）
+
+対応 Foundry VTT: v11〜v13（v14 は上記のアドベンチャーモジュール版を使ってください）
 
 1. セットアップ画面の「ゲームワールド」タブで「ワールドのインストール」を開く
 2. 下部の「マニフェストURL」に以下を貼り付けてインストール
