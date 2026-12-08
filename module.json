@@ -1,0 +1,50 @@
+{
+    "id": "kaibutsuchintai",
+    "title": "怪物賃貸（作者：アルバガルド）",
+    "description": "<p>“塔の街” シャーンの淀みが集まる<br />デューラ下層。<br />そこに一軒のアパートが建っている。<br />身分も種族も犯罪歴も問われない。<br />あらゆるはぐれ者たちが入居する。<br />誰が呼んだか “怪物賃貸”。<br />そんな一癖も二癖もある入居者から、<br />家賃を取り立てる。<br />だがここは犯罪と陰謀が渦巻く<br />シャーンのどん底……<br />この仕事、平穏無事にすむはずがない！<br />さあ、エベロンで諸君を待っている！</p>",
+    "version": "0.9.0",
+    "authors": [
+        {
+            "name": "kenken",
+            "discord": "kenken0306"
+        }
+    ],
+    "compatibility": {
+        "minimum": "14",
+        "verified": "14"
+    },
+    "relationships": {
+        "systems": [
+            {
+                "id": "dnd5e",
+                "type": "system",
+                "compatibility": {
+                    "minimum": "5.3.0"
+                }
+            }
+        ],
+        "requires": [
+            {
+                "id": "dnd5eja",
+                "type": "module",
+                "compatibility": {}
+            }
+        ]
+    },
+    "packs": [
+        {
+            "name": "kaibutsuchintai",
+            "label": "怪物賃貸",
+            "path": "packs/kaibutsuchintai",
+            "type": "Adventure",
+            "system": "dnd5e",
+            "ownership": {
+                "PLAYER": "OBSERVER",
+                "ASSISTANT": "OWNER"
+            }
+        }
+    ],
+    "url": "https://github.com/kenken-trpg/kaibutsuchintai",
+    "manifest": "https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/v14-adventure/module.json",
+    "download": "https://github.com/kenken-trpg/kaibutsuchintai/archive/v14-adventure.zip"
+}

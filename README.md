@@ -2,25 +2,31 @@
 ## D&D5版　レベル1～2　アドヴェンチャー
 
     原作・著作: 池梟リョーマ＝アルバガルド
-    FVTTワールドデータ編集：kenken (ディスコード：kenken0306)
-    対応dnd5eバージョン: 2.2.2
-    ワールドバージョン: 0.8.10
+    FVTTデータ編集：kenken (ディスコード：kenken0306)
+    対応 Foundry VTT: v14
+    対応dnd5eバージョン: 5.3.0 以降
+    モジュールバージョン: 0.9.0
 
-world for Foundry VTT
+Adventure module for Foundry VTT v14
+
+（Foundry VTT v13 以前でワールドとして使う場合は [main ブランチ](https://github.com/kenken-trpg/kaibutsuchintai/tree/main) を参照してください）
 
 インストール方法
 
-対応 Foundry VTT: v11〜v13（v14 はワールドのマニフェストURLインストールに対応していません）
-
-1. セットアップ画面の「ゲームワールド」タブで「ワールドのインストール」を開く
+1. セットアップ画面の「アドオンモジュール」タブで「モジュールのインストール」を開く
 2. 下部の「マニフェストURL」に以下を貼り付けてインストール
 
-リンク： [https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/main/world.json](https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/main/world.json)
+リンク： [https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/v14-adventure/module.json](https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/v14-adventure/module.json)
 
 前提モジュール「日本語化（DnD5版）」(dnd5eja) も合わせてインストールされます。
-ワールドは `Data/worlds/kaibutsu` にインストールされます（画像パスがこのフォルダ名を前提にしているため、フォルダ名は変えないでください）。
 
-手動インストール：[ZIP](https://github.com/kenken-trpg/kaibutsuchintai/archive/main.zip) を展開し、中のフォルダを `kaibutsu` に名前を変えて `Data/worlds/` に置いてください。
+使い方
+
+1. dnd5e システムで新しいワールドを作成して起動する
+2. 「モジュール管理」で「怪物賃貸」を有効にする
+3. コンペンディウムの「怪物賃貸」を開き、アドベンチャー「怪物賃貸」を開いて「インポート」を押す
+
+シーン・NPC/敵コマ・ジャーナル（DM用資料）・ランダム表・BGMプレイリストがワールドに取り込まれます。
 
 トレーラー
 
