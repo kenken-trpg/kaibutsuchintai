@@ -4,7 +4,7 @@
     原作・著作: 池梟リョーマ＝アルバガルド
     FVTTワールドデータ編集：kenken (ディスコード：kenken0306)
     対応dnd5eバージョン: 2.2.2
-    ワールドバージョン: 0.8.1
+    ワールドバージョン: 0.8.10
 
 world for Foundry VTT
 
@@ -12,7 +12,7 @@ world for Foundry VTT
 
 以下のリンクをワールドとしてインストールしてください。
 
-リンク： [https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/master/world.json](https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/master/world.json)
+リンク： [https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/main/world.json](https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/main/world.json)
 
 トレーラー
 
