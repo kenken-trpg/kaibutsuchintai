@@ -1,8 +1,8 @@
 {
     "title": "怪物賃貸（作者：アルバガルド）",
-    "id": "kaibutsuchintai",
+    "id": "kaibutsu",
     "system": "dnd5e",
-    "background": "worlds/kaibutsuchintai/EuMfUpwUUAY_hGh.png",
+    "background": "worlds/kaibutsu/EuMfUpwUUAY_hGh.png",
     "coreVersion": "11.306",
     "version": "0.8.10",
     "compatibility": {
