@@ -16,7 +16,7 @@ Adventure module for Foundry VTT v14
 1. セットアップ画面の「アドオンモジュール」タブで「モジュールのインストール」を開く
 2. 下部の「マニフェストURL」に以下を貼り付けてインストール
 
-リンク： [https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/v14-adventure/module.json](https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/v14-adventure/module.json)
+リンク： [https://github.com/kenken-trpg/kaibutsuchintai/releases/latest/download/module.json](https://github.com/kenken-trpg/kaibutsuchintai/releases/latest/download/module.json)
 
 前提モジュール「日本語化（DnD5版）」(dnd5eja) も合わせてインストールされます。
 
