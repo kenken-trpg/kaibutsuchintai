@@ -10,9 +10,17 @@ world for Foundry VTT
 
 インストール方法
 
-以下のリンクをワールドとしてインストールしてください。
+対応 Foundry VTT: v11〜v13（v14 はワールドのマニフェストURLインストールに対応していません）
+
+1. セットアップ画面の「ゲームワールド」タブで「ワールドのインストール」を開く
+2. 下部の「マニフェストURL」に以下を貼り付けてインストール
 
 リンク： [https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/main/world.json](https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/main/world.json)
+
+前提モジュール「日本語化（DnD5版）」(dnd5eja) も合わせてインストールされます。
+ワールドは `Data/worlds/kaibutsu` にインストールされます（画像パスがこのフォルダ名を前提にしているため、フォルダ名は変えないでください）。
+
+手動インストール：[ZIP](https://github.com/kenken-trpg/kaibutsuchintai/archive/main.zip) を展開し、中のフォルダを `kaibutsu` に名前を変えて `Data/worlds/` に置いてください。
 
 トレーラー
 
