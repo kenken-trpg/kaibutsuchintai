@@ -9,9 +9,14 @@
 
 Adventure module for Foundry VTT v14
 
-（Foundry VTT v13 以前でワールドとして使う場合は [main ブランチ](https://github.com/kenken-trpg/kaibutsuchintai/tree/main) を参照してください）
+> **Foundry VTT v11〜v13 をお使いの方へ**
+> v13 以前ではワールド版をそのままインストールできます。
+> [main ブランチ（ワールド版）](https://github.com/kenken-trpg/kaibutsuchintai/tree/main)
+>
+> 「ゲームワールド」タブの「ワールドのインストール」で、マニフェストURLに以下を貼り付けてください。
+> `https://raw.githubusercontent.com/kenken-trpg/kaibutsuchintai/main/world.json`
 
-インストール方法
+インストール方法（v14・アドベンチャーモジュール版）
 
 1. セットアップ画面の「アドオンモジュール」タブで「モジュールのインストール」を開く
 2. 下部の「マニフェストURL」に以下を貼り付けてインストール
